@@ -17,6 +17,7 @@ Start a new module from the appropriate template, then replace the placeholder n
 ## Examples
 
 - [SRAM macro, 1RW with lane write mask](examples/sram_macro_1rw_clkp1_rsync1_hold_wmask.v) — parameterized module: parameter port list with auto-compute, aligned port groups, resetless memory array, `always_ff` storage.
+- [SRAM macro, 1R1W with lane write mask](examples/sram_macro_1r1w_clkp1_rsync1_hold_wmask.v) — independent read and write ports with a separately declared collision signal driven by a continuous assignment.
 
 Examples show the conventions applied. Where an example differs from the rules above, the rules win. Do not carry design-specific behavior from an example into other designs.
 
